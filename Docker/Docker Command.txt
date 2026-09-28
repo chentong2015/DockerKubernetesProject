@@ -5,6 +5,7 @@ TODO. 容器化过程: 将应用程序打包成容器，然后在容器中运行
 
 > docker build -t image-name .  根据当前目录下Dockerfile文件来构建镜像，设置镜像的tag名称
 > docker build -t image-name:version .  设置镜像的版本号
+
 > docker image ls 查看所有的镜像
 > docker images   显示本地所有的镜像/或者使用Docker Desktop查看
   REPOSITORY  TAG      IMAGE_ID    CREATED    SIZE
