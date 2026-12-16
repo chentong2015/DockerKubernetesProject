@@ -1,0 +1,12 @@
+
+
+
+> podman compose version
+  >>>> Executing external compose provider
+  "C:\\Users\\chent5\\.venvs\\podman-compose\\Scripts\\podman-compose.exe".
+  Please see podman-compose(1) for how to disable this message. <<<<
+
+  podman-compose version 1.6.0
+  podman version 6.1.4
+
+> podman compose up -d

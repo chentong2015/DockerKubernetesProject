@@ -1,0 +1,12 @@
+RedHat官方仓库
+> podman pull quay.io/podman/hello
+
+Docker Hub官方仓库
+> podman pull docker.io/library/nginx:latest
+> podman run -d --name podman-nginx-test -p 8081:80 docker.io/library/nginx:latest
+> podman ps
+
+Priave企业私有仓库
+> podman login jenkins-deploy.xxx.net
+  Username:
+  Password:

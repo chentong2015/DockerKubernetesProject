@@ -1,0 +1,20 @@
+TODO. Podman Machine (Podman Engine) 必须先启动
+> podman machine list
+> podman machine inspect podman-machine-default2
+
+修改Machine网络模式: 从私有仓库下拉镜像
+> podman machine stop podman-machine-default2
+> podman machine set --user-mode-networking=true podman-machine-default2
+> podman machine start podman-machine-default2
+
+
+处理Machine异常关闭: 重启后无法获取镜像
+> podman machine stop podman-machine-default2
+> Remove-Item "$env:TEMP\podman\podman-machine-default2-api.sock" -Force
+> podman machine start podman-machine-default2
+
+> Get-ChildItem "$env:TEMP\podman"
+  Directory: C:\Users\chent5\AppData\Local\Temp\podman
+  Mode          LastWriteTime            Length Name
+  ----          -------------            ------ ----
+  -a---l        12/16/2026  10:05 AM     0 podman-machine-default2-api.sock

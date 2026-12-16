@@ -1,0 +1,8 @@
+Podman 开源容器管理工具, 功能与Docker一致
+
+https://podman.io/docs
+https://podman-desktop.io/docs/installation/macos-install
+https://podman-desktop.io/docs/migrating-from-docker/managing-docker-compatibility
+
+https://www.golinuxcloud.com/podman-vs-docker/
+https://www.golinuxcloud.com/podman-command-in-linux/
