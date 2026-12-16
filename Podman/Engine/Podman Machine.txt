@@ -2,12 +2,6 @@ TODO. Podman Machine (Podman Engine) 必须先启动
 > podman machine list
 > podman machine inspect podman-machine-default2
 
-修改Machine网络模式: 从私有仓库下拉镜像
-> podman machine stop podman-machine-default2
-> podman machine set --user-mode-networking=true podman-machine-default2
-> podman machine start podman-machine-default2
-
-
 处理Machine异常关闭: 重启后无法获取镜像
 > podman machine stop podman-machine-default2
 > Remove-Item "$env:TEMP\podman\podman-machine-default2-api.sock" -Force

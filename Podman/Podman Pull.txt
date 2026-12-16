@@ -10,3 +10,9 @@ Priave企业私有仓库
 > podman login jenkins-deploy.xxx.net
   Username:
   Password:
+
+
+修改Machine网络模式: 从私有仓库下拉镜像, 使用Windows主机VPN
+> podman machine stop podman-machine-default2
+> podman machine set --user-mode-networking=true podman-machine-default2
+> podman machine start podman-machine-default2

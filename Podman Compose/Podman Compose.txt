@@ -1,11 +1,17 @@
+TODO. podman-compose是Python实现的Compose工具
+安装Podman Compose，不再依赖Docker compose启动.yml文件
+根据PODMAN_COMPOSE_PROVIDER环境变量调用podman-compose
 
-
+> podman compose version
+  >>>> Executing external compose provider
+  "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker-compose.exe".
+  Please see podman-compose(1) for how to disable this message. <<<<
+  Docker Compose version v5.5.0
 
 > podman compose version
   >>>> Executing external compose provider
   "C:\\Users\\chent5\\.venvs\\podman-compose\\Scripts\\podman-compose.exe".
   Please see podman-compose(1) for how to disable this message. <<<<
-
   podman-compose version 1.6.0
   podman version 6.1.4
 
